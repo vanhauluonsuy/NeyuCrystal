@@ -1,0 +1,18 @@
+# ============================================================
+#  NeyuCrystal — Cấu hình sát thương End Crystal
+# ============================================================
+
+# Hệ số nhân sát thương End Crystal lên người chơi.
+#
+#   1.0  = giống hệt mặc định của Minecraft
+#   1.2  = tăng 20% so với mặc định  (khuyến nghị)
+#   2.0  = gấp đôi sát thương mặc định
+#   0.5  = giảm còn một nửa
+#
+# Giá trị phải > 0. Nếu đặt <= 0 plugin sẽ tự đặt lại về 1.2.
+crystal-damage-multiplier: 1.2
+
+# Bật chế độ debug để in thông tin sát thương vào console.
+# Hữu ích khi bạn muốn kiểm tra giá trị thực tế.
+# Đặt false khi server đang chạy bình thường để tránh spam log.
+debug: false

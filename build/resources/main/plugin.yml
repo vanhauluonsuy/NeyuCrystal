@@ -1,0 +1,24 @@
+name: NeyuCrystal
+version: '1.0'
+main: vanhauluonsuy.neyuCrystal.NeyuCrystal
+api-version: '1.21'
+folia-supported: true
+prefix: NeyuCrystal
+authors: [ vanhauluonsuy ]
+description: Tăng sát thương End Crystal lên +20% (hoặc tùy chỉnh qua config).
+website: https://github.com/vanhauluonsuy
+
+commands:
+  neyucrystal:
+    description: Lệnh quản lý NeyuCrystal plugin.
+    usage: /neyucrystal <reload|info>
+    aliases: [ nc, ncrystal ]
+    permission: neyucrystal.use
+
+permissions:
+  neyucrystal.use:
+    description: Truy cập lệnh cơ bản /neyucrystal info.
+    default: op
+  neyucrystal.reload:
+    description: Quyền reload config plugin.
+    default: op
